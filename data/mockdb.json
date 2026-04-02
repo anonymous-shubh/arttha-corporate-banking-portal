@@ -1,0 +1,470 @@
+{
+  "users": [
+    {
+      "id": "USR-001",
+      "name": "Ayesha Karim",
+      "email": "ayesha.k@example.com",
+      "role": "retail",
+      "avatar": null,
+      "customerId": "CUST-1001",
+      "deviceId": "DEV-AK-001"
+    },
+    {
+      "id": "USR-002",
+      "name": "Mohammed Al-Farsi",
+      "email": "m.alfarsi@greenfarms.ae",
+      "role": "corporate",
+      "avatar": null,
+      "customerId": "CUST-2001",
+      "entities": ["ENT-001", "ENT-002"],
+      "deviceId": "DEV-MF-001"
+    },
+    {
+      "id": "USR-003",
+      "name": "Fatima Hassan",
+      "email": "fatima.h@kaf.bank",
+      "role": "admin",
+      "avatar": null,
+      "customerId": null,
+      "deviceId": "DEV-FH-001"
+    },
+    {
+      "id": "USR-004",
+      "name": "Omar Khalil",
+      "email": "omar.k@greenfarms.ae",
+      "role": "corporate",
+      "avatar": null,
+      "customerId": "CUST-2001",
+      "entities": ["ENT-001"],
+      "deviceId": "DEV-OK-001"
+    }
+  ],
+  "customers": [
+    {
+      "id": "CUST-1001",
+      "type": "retail",
+      "name": "Ayesha Karim",
+      "dob": "1988-05-12",
+      "id_type": "passport",
+      "id_number": "P1234567",
+      "nationality": "UAE",
+      "kyc_status": "verified",
+      "kyc_progress": 100,
+      "email": "ayesha.k@example.com",
+      "mobile": "+971501234567",
+      "address": "Apt 12B, Al Reem Tower, Abu Dhabi, UAE",
+      "accounts": ["ACC-2001", "ACC-2002"],
+      "created_at": "2025-06-15T10:00:00Z"
+    },
+    {
+      "id": "CUST-2001",
+      "type": "business",
+      "name": "GreenFarms Agro LLC",
+      "registration_number": "REG-AG-887",
+      "industry": "Agriculture",
+      "incorporation_date": "2020-03-10",
+      "kyc_status": "pending",
+      "kyc_progress": 65,
+      "email": "contact@greenfarms.ae",
+      "mobile": "+971509876543",
+      "address": "Building 7, Business Bay, Dubai, UAE",
+      "accounts": ["ACC-3001", "ACC-3002", "ACC-3003"],
+      "entities": ["ENT-001", "ENT-002"],
+      "created_at": "2025-08-20T09:00:00Z"
+    },
+    {
+      "id": "CUST-3001",
+      "type": "business",
+      "name": "BlueAqua Fisheries",
+      "registration_number": "REG-AQ-772",
+      "industry": "Aquaculture",
+      "incorporation_date": "2019-07-22",
+      "kyc_status": "verified",
+      "kyc_progress": 100,
+      "email": "ops@blueaqua.ae",
+      "mobile": "+971507654321",
+      "address": "Warehouse 4, Fujairah Port, UAE",
+      "accounts": ["ACC-4001"],
+      "entities": ["ENT-003"],
+      "created_at": "2025-04-10T11:30:00Z"
+    },
+    {
+      "id": "CUST-4001",
+      "type": "retail",
+      "name": "Khalid Bin Saeed",
+      "dob": "1992-11-08",
+      "id_type": "emirates_id",
+      "id_number": "784-1992-1234567-1",
+      "nationality": "UAE",
+      "kyc_status": "expired",
+      "kyc_progress": 80,
+      "email": "khalid.s@example.com",
+      "mobile": "+971505551234",
+      "address": "Villa 22, Jumeirah, Dubai, UAE",
+      "accounts": ["ACC-5001"],
+      "created_at": "2025-01-08T14:00:00Z"
+    }
+  ],
+  "entities": [
+    {
+      "id": "ENT-001",
+      "customerId": "CUST-2001",
+      "name": "GreenFarms Agro LLC",
+      "regNumber": "REG-AG-887",
+      "type": "LLC",
+      "industry": "Agriculture",
+      "country": "UAE"
+    },
+    {
+      "id": "ENT-002",
+      "customerId": "CUST-2001",
+      "name": "GreenFarms Trading FZE",
+      "regNumber": "REG-GT-445",
+      "type": "Free Zone Entity",
+      "industry": "Trading",
+      "country": "UAE"
+    },
+    {
+      "id": "ENT-003",
+      "customerId": "CUST-3001",
+      "name": "BlueAqua Fisheries",
+      "regNumber": "REG-AQ-772",
+      "type": "LLC",
+      "industry": "Aquaculture",
+      "country": "UAE"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "ACC-2001",
+      "customerId": "CUST-1001",
+      "entityId": null,
+      "name": "Personal Savings",
+      "account_type": "savings",
+      "accountNumber": "1001200100001",
+      "iban": "AE070331234567890123456",
+      "currency": "AED",
+      "balance": 12500.42,
+      "available_balance": 12000.42,
+      "product_code": "PRD-SAV-01",
+      "status": "active",
+      "opened_date": "2025-06-15"
+    },
+    {
+      "id": "ACC-2002",
+      "customerId": "CUST-1001",
+      "entityId": null,
+      "name": "Personal Current",
+      "account_type": "current",
+      "accountNumber": "1001200100002",
+      "iban": "AE070331234567890123457",
+      "currency": "AED",
+      "balance": 3250.00,
+      "available_balance": 3250.00,
+      "product_code": "PRD-CUR-01",
+      "status": "active",
+      "opened_date": "2025-07-20"
+    },
+    {
+      "id": "ACC-3001",
+      "customerId": "CUST-2001",
+      "entityId": "ENT-001",
+      "name": "GreenFarms Operating",
+      "account_type": "current",
+      "accountNumber": "2001300100001",
+      "iban": "AE070339876543210987654",
+      "currency": "AED",
+      "balance": 560000.00,
+      "available_balance": 535000.00,
+      "product_code": "PRD-BIZ-CC",
+      "status": "active",
+      "opened_date": "2025-08-20"
+    },
+    {
+      "id": "ACC-3002",
+      "customerId": "CUST-2001",
+      "entityId": "ENT-001",
+      "name": "Agro Escrow",
+      "account_type": "escrow",
+      "accountNumber": "2001300100002",
+      "iban": "AE070339876543210987655",
+      "currency": "AED",
+      "balance": 50000.00,
+      "available_balance": 50000.00,
+      "product_code": "PRD-AGRO-ESCROW",
+      "status": "active",
+      "opened_date": "2025-09-01"
+    },
+    {
+      "id": "ACC-3003",
+      "customerId": "CUST-2001",
+      "entityId": "ENT-002",
+      "name": "Trading FZE Current",
+      "account_type": "current",
+      "accountNumber": "2001300200001",
+      "iban": "AE070339876543210987656",
+      "currency": "USD",
+      "balance": 125000.00,
+      "available_balance": 125000.00,
+      "product_code": "PRD-BIZ-CC",
+      "status": "active",
+      "opened_date": "2025-10-15"
+    },
+    {
+      "id": "ACC-4001",
+      "customerId": "CUST-3001",
+      "entityId": "ENT-003",
+      "name": "BlueAqua Operating",
+      "account_type": "current",
+      "accountNumber": "3001400100001",
+      "iban": "AE070331122334455667788",
+      "currency": "AED",
+      "balance": 78000.00,
+      "available_balance": 72000.00,
+      "product_code": "PRD-AQUA-01",
+      "status": "active",
+      "opened_date": "2025-04-10"
+    },
+    {
+      "id": "ACC-5001",
+      "customerId": "CUST-4001",
+      "entityId": null,
+      "name": "Khalid Savings",
+      "account_type": "savings",
+      "accountNumber": "4001500100001",
+      "iban": "AE070335566778899001122",
+      "currency": "AED",
+      "balance": 45800.75,
+      "available_balance": 45800.75,
+      "product_code": "PRD-SAV-01",
+      "status": "active",
+      "opened_date": "2025-01-08"
+    }
+  ],
+  "transactions": [
+    {"id":"TX-001","account_id":"ACC-2001","date":"2026-03-13T08:15:00Z","amount":5000.00,"currency":"AED","type":"credit","status":"completed","narration":"Salary Credit - Emirates Group","category":"income","reference":"SAL-20260313-001","counterparty":"Emirates Group HR","running_balance":12500.42},
+    {"id":"TX-002","account_id":"ACC-2001","date":"2026-03-12T14:30:00Z","amount":-250.00,"currency":"AED","type":"debit","status":"completed","narration":"POS - Carrefour Hypermarket","category":"groceries","reference":"POS-20260312-042","counterparty":"Carrefour","running_balance":7500.42},
+    {"id":"TX-003","account_id":"ACC-2001","date":"2026-03-11T09:00:00Z","amount":-1200.00,"currency":"AED","type":"debit","status":"completed","narration":"Rent Transfer - Mar 2026","category":"housing","reference":"TRF-20260311-001","counterparty":"Al Reem Properties","running_balance":7750.42},
+    {"id":"TX-004","account_id":"ACC-2001","date":"2026-03-10T16:45:00Z","amount":-85.50,"currency":"AED","type":"debit","status":"completed","narration":"DEWA Utility Payment","category":"utilities","reference":"BILL-20260310-001","counterparty":"DEWA","running_balance":8950.42},
+    {"id":"TX-005","account_id":"ACC-2001","date":"2026-03-09T11:20:00Z","amount":-320.00,"currency":"AED","type":"debit","status":"completed","narration":"Online Shopping - Amazon.ae","category":"shopping","reference":"ONL-20260309-003","counterparty":"Amazon.ae","running_balance":9035.92},
+    {"id":"TX-006","account_id":"ACC-2001","date":"2026-03-08T10:00:00Z","amount":2000.00,"currency":"AED","type":"credit","status":"completed","narration":"Transfer from Khalid Bin Saeed","category":"transfer","reference":"P2P-20260308-001","counterparty":"Khalid Bin Saeed","running_balance":9355.92},
+    {"id":"TX-007","account_id":"ACC-2001","date":"2026-03-07T19:30:00Z","amount":-150.00,"currency":"AED","type":"debit","status":"completed","narration":"Restaurant - The Maine","category":"dining","reference":"POS-20260307-018","counterparty":"The Maine Restaurant","running_balance":7355.92},
+    {"id":"TX-008","account_id":"ACC-2001","date":"2026-03-06T13:00:00Z","amount":-500.00,"currency":"AED","type":"debit","status":"completed","narration":"ATM Withdrawal - Mall of Emirates","category":"cash","reference":"ATM-20260306-004","counterparty":"ATM","running_balance":7505.92},
+    {"id":"TX-009","account_id":"ACC-2001","date":"2026-03-05T08:30:00Z","amount":-45.00,"currency":"AED","type":"debit","status":"completed","narration":"Etisalat Mobile Recharge","category":"telecom","reference":"BILL-20260305-002","counterparty":"Etisalat","running_balance":8005.92},
+    {"id":"TX-010","account_id":"ACC-2001","date":"2026-03-04T15:00:00Z","amount":1500.00,"currency":"AED","type":"credit","status":"completed","narration":"Freelance Payment - Design Work","category":"income","reference":"TRF-20260304-005","counterparty":"Creative Agency LLC","running_balance":8050.92},
+    {"id":"TX-011","account_id":"ACC-2002","date":"2026-03-12T10:00:00Z","amount":-800.00,"currency":"AED","type":"debit","status":"completed","narration":"Transfer to Savings","category":"transfer","reference":"INT-20260312-001","counterparty":"Self - Savings","running_balance":3250.00},
+    {"id":"TX-012","account_id":"ACC-2002","date":"2026-03-10T09:00:00Z","amount":4050.00,"currency":"AED","type":"credit","status":"completed","narration":"Salary Credit - Emirates Group","category":"income","reference":"SAL-20260310-002","counterparty":"Emirates Group HR","running_balance":4050.00},
+    {"id":"TX-020","account_id":"ACC-3001","date":"2026-03-13T09:10:00Z","amount":-25000.00,"currency":"AED","type":"debit","status":"pending","narration":"Payroll Batch #PB-001 - March Salaries","category":"payroll","reference":"PB-001","counterparty":"Multiple Employees","running_balance":535000.00},
+    {"id":"TX-021","account_id":"ACC-3001","date":"2026-03-12T14:00:00Z","amount":120000.00,"currency":"AED","type":"credit","status":"completed","narration":"Client Payment - Al Khaleej Foods","category":"receivable","reference":"INV-2026-0038","counterparty":"Al Khaleej Foods LLC","running_balance":560000.00},
+    {"id":"TX-022","account_id":"ACC-3001","date":"2026-03-11T11:30:00Z","amount":-42000.00,"currency":"AED","type":"debit","status":"completed","narration":"Supplier Payment - AgriTech Solutions","category":"supplier","reference":"SUP-20260311-001","counterparty":"AgriTech Solutions FZE","running_balance":440000.00},
+    {"id":"TX-023","account_id":"ACC-3001","date":"2026-03-10T08:45:00Z","amount":-15500.00,"currency":"AED","type":"debit","status":"completed","narration":"Equipment Lease - Q1 2026","category":"lease","reference":"LEASE-Q1-2026","counterparty":"Emirates Equipment Leasing","running_balance":482000.00},
+    {"id":"TX-024","account_id":"ACC-3001","date":"2026-03-09T16:00:00Z","amount":85000.00,"currency":"AED","type":"credit","status":"completed","narration":"Client Payment - Fresh Foods Co.","category":"receivable","reference":"INV-2026-0035","counterparty":"Fresh Foods Co.","running_balance":497500.00},
+    {"id":"TX-025","account_id":"ACC-3001","date":"2026-03-08T10:20:00Z","amount":-8700.00,"currency":"AED","type":"debit","status":"completed","narration":"Insurance Premium - Annual","category":"insurance","reference":"INS-2026-001","counterparty":"Takaful Insurance","running_balance":412500.00},
+    {"id":"TX-026","account_id":"ACC-3001","date":"2026-03-07T09:00:00Z","amount":-3200.00,"currency":"AED","type":"debit","status":"completed","narration":"Office Supplies - Staples","category":"operations","reference":"POS-20260307-011","counterparty":"Staples UAE","running_balance":421200.00},
+    {"id":"TX-027","account_id":"ACC-3001","date":"2026-03-06T13:45:00Z","amount":200000.00,"currency":"AED","type":"credit","status":"completed","narration":"Government Grant - Agro Development","category":"grant","reference":"GOV-AGRO-2026-Q1","counterparty":"Ministry of Economy","running_balance":424400.00},
+    {"id":"TX-028","account_id":"ACC-3001","date":"2026-03-05T11:00:00Z","amount":-67000.00,"currency":"AED","type":"debit","status":"completed","narration":"Fertilizer Purchase - BioGrow","category":"inventory","reference":"PO-20260305-002","counterparty":"BioGrow DMCC","running_balance":224400.00},
+    {"id":"TX-029","account_id":"ACC-3001","date":"2026-03-04T15:30:00Z","amount":91400.00,"currency":"AED","type":"credit","status":"completed","narration":"Export Revenue - Oman Client","category":"receivable","reference":"EXP-20260304-001","counterparty":"Oman Fresh Markets","running_balance":291400.00},
+    {"id":"TX-030","account_id":"ACC-3002","date":"2026-03-10T09:00:00Z","amount":-10000.00,"currency":"AED","type":"debit","status":"completed","narration":"Escrow Release - Phase 1","category":"escrow","reference":"ESC-PH1-001","counterparty":"Farm Development Fund","running_balance":40000.00},
+    {"id":"TX-031","account_id":"ACC-3003","date":"2026-03-12T10:00:00Z","amount":45000.00,"currency":"USD","type":"credit","status":"completed","narration":"Export Payment - Saudi Arabia","category":"receivable","reference":"EXP-SA-20260312","counterparty":"Saudi Fresh Markets","running_balance":125000.00},
+    {"id":"TX-032","account_id":"ACC-3003","date":"2026-03-08T14:30:00Z","amount":-18000.00,"currency":"USD","type":"debit","status":"completed","narration":"Import Payment - Seeds","category":"supplier","reference":"IMP-20260308-001","counterparty":"Global Seeds Inc.","running_balance":80000.00},
+    {"id":"TX-040","account_id":"ACC-4001","date":"2026-03-12T08:00:00Z","amount":-12000.00,"currency":"AED","type":"debit","status":"completed","narration":"Fuel & Vessel Maintenance","category":"operations","reference":"OPS-20260312-001","counterparty":"Marine Services LLC","running_balance":66000.00},
+    {"id":"TX-041","account_id":"ACC-4001","date":"2026-03-11T16:00:00Z","amount":35000.00,"currency":"AED","type":"credit","status":"completed","narration":"Fish Sales - Fujairah Market","category":"sales","reference":"SALE-20260311-001","counterparty":"Fujairah Fish Market","running_balance":78000.00},
+    {"id":"TX-050","account_id":"ACC-5001","date":"2026-03-10T12:00:00Z","amount":-2000.00,"currency":"AED","type":"debit","status":"completed","narration":"Transfer to Ayesha Karim","category":"transfer","reference":"P2P-20260310-001","counterparty":"Ayesha Karim","running_balance":45800.75}
+  ],
+  "paymentBatches": [
+    {
+      "id": "PB-001",
+      "entityId": "ENT-001",
+      "corporate_id": "CUST-2001",
+      "name": "March 2026 Salaries",
+      "file_name": "payroll_mar2026.csv",
+      "uploaded_by": "USR-004",
+      "uploaded_by_name": "Omar Khalil",
+      "uploaded_at": "2026-03-13T08:00:00Z",
+      "total_amount": 25000.00,
+      "currency": "AED",
+      "total_records": 3,
+      "valid_records": 3,
+      "invalid_records": 0,
+      "status": "pending_approval",
+      "items": [
+        {"emp_id":"E-001","name":"Ahmed Youssef","account":"1001200100010","amount":8000.00,"narration":"March 2026 salary"},
+        {"emp_id":"E-002","name":"Sara Al-Maktoum","account":"1001200100011","amount":9500.00,"narration":"March 2026 salary"},
+        {"emp_id":"E-003","name":"Raj Patel","account":"1001200100012","amount":7500.00,"narration":"March 2026 salary"}
+      ],
+      "approvals": [
+        {"by":"USR-002","name":"Mohammed Al-Farsi","role":"primary","status":"pending","timestamp":null}
+      ]
+    },
+    {
+      "id": "PB-002",
+      "entityId": "ENT-001",
+      "corporate_id": "CUST-2001",
+      "name": "February 2026 Salaries",
+      "file_name": "payroll_feb2026.csv",
+      "uploaded_by": "USR-004",
+      "uploaded_by_name": "Omar Khalil",
+      "uploaded_at": "2026-02-12T08:00:00Z",
+      "total_amount": 24500.00,
+      "currency": "AED",
+      "total_records": 3,
+      "valid_records": 3,
+      "invalid_records": 0,
+      "status": "completed",
+      "items": [
+        {"emp_id":"E-001","name":"Ahmed Youssef","account":"1001200100010","amount":8000.00,"narration":"February 2026 salary"},
+        {"emp_id":"E-002","name":"Sara Al-Maktoum","account":"1001200100011","amount":9000.00,"narration":"February 2026 salary"},
+        {"emp_id":"E-003","name":"Raj Patel","account":"1001200100012","amount":7500.00,"narration":"February 2026 salary"}
+      ],
+      "approvals": [
+        {"by":"USR-002","name":"Mohammed Al-Farsi","role":"primary","status":"approved","timestamp":"2026-02-12T10:30:00Z"}
+      ]
+    }
+  ],
+  "approvals": [
+    {
+      "id": "APR-001",
+      "entityId": "ENT-001",
+      "type": "payment_batch",
+      "referenceId": "PB-001",
+      "requester": "USR-004",
+      "requesterName": "Omar Khalil",
+      "amount": 25000.00,
+      "currency": "AED",
+      "description": "March 2026 Payroll - 3 employees",
+      "status": "pending",
+      "createdAt": "2026-03-13T08:05:00Z",
+      "approvalChain": [
+        {"signatory":"USR-002","name":"Mohammed Al-Farsi","status":"pending","timestamp":null}
+      ]
+    },
+    {
+      "id": "APR-002",
+      "entityId": "ENT-001",
+      "type": "payment",
+      "referenceId": "PMT-005",
+      "requester": "USR-004",
+      "requesterName": "Omar Khalil",
+      "amount": 42000.00,
+      "currency": "AED",
+      "description": "Supplier Payment - AgriTech Solutions FZE",
+      "status": "pending",
+      "createdAt": "2026-03-12T09:00:00Z",
+      "approvalChain": [
+        {"signatory":"USR-002","name":"Mohammed Al-Farsi","status":"pending","timestamp":null}
+      ]
+    },
+    {
+      "id": "APR-003",
+      "entityId": "ENT-001",
+      "type": "payment",
+      "referenceId": "PMT-006",
+      "requester": "USR-004",
+      "requesterName": "Omar Khalil",
+      "amount": 8700.00,
+      "currency": "AED",
+      "description": "Takaful Insurance Premium - Annual Renewal",
+      "status": "approved",
+      "createdAt": "2026-03-07T14:00:00Z",
+      "approvalChain": [
+        {"signatory":"USR-002","name":"Mohammed Al-Farsi","status":"approved","timestamp":"2026-03-07T16:30:00Z"}
+      ]
+    },
+    {
+      "id": "APR-004",
+      "entityId": "ENT-002",
+      "type": "payment",
+      "referenceId": "PMT-007",
+      "requester": "USR-002",
+      "requesterName": "Mohammed Al-Farsi",
+      "amount": 18000.00,
+      "currency": "USD",
+      "description": "Import Payment - Global Seeds Inc.",
+      "status": "approved",
+      "createdAt": "2026-03-08T10:00:00Z",
+      "approvalChain": [
+        {"signatory":"USR-002","name":"Mohammed Al-Farsi","status":"approved","timestamp":"2026-03-08T10:05:00Z"}
+      ]
+    },
+    {
+      "id": "APR-005",
+      "entityId": "ENT-001",
+      "type": "signatory",
+      "referenceId": "SIG-REQ-001",
+      "requester": "USR-002",
+      "requesterName": "Mohammed Al-Farsi",
+      "amount": null,
+      "currency": null,
+      "description": "Add new signatory - Layla Ahmed (Limit: AED 50,000)",
+      "status": "pending",
+      "createdAt": "2026-03-11T11:00:00Z",
+      "approvalChain": [
+        {"signatory":"USR-003","name":"Fatima Hassan","status":"pending","timestamp":null}
+      ]
+    }
+  ],
+  "products": [
+    {"code":"PRD-SAV-01","name":"KAF Al-Wafra Savings","category":"savings","shariah_flag":true,"shariah_structure":"Mudarabah","description":"Shariah-compliant savings account with competitive profit-sharing rates based on Mudarabah principles.","features":["Mudarabah-based profit sharing","No minimum balance requirement","Monthly profit distribution","Free debit card"],"profit_rate":"4.25% p.a. indicative","eligibility":"UAE residents, 18+","currencies":["AED","USD"]},
+    {"code":"PRD-CUR-01","name":"KAF Daily Current","category":"savings","shariah_flag":true,"shariah_structure":"Wadiah","description":"Everyday current account for convenient daily banking needs.","features":["Zero minimum balance","Free online banking","Contactless debit card","Real-time notifications"],"profit_rate":null,"eligibility":"UAE residents, 18+","currencies":["AED"]},
+    {"code":"PRD-BIZ-CC","name":"KAF Business Current","category":"business","shariah_flag":true,"shariah_structure":"Wadiah","description":"Full-featured business current account with multi-signatory support and cash management tools.","features":["Multi-signatory support","Bulk payment processing","Integrated cash management","Trade finance ready"],"profit_rate":null,"eligibility":"Registered UAE businesses","currencies":["AED","USD","EUR","GBP"]},
+    {"code":"PRD-BIZ-SAV","name":"KAF Business Savings","category":"business","shariah_flag":true,"shariah_structure":"Mudarabah","description":"Business savings account to grow your corporate reserves with Shariah-compliant returns.","features":["Competitive profit rates","Flexible withdrawal","Corporate reporting","Multi-currency"],"profit_rate":"3.75% p.a. indicative","eligibility":"Registered UAE businesses","currencies":["AED","USD"]},
+    {"code":"PRD-AGRO-ESCROW","name":"Agro Escrow Account","category":"agro","shariah_flag":true,"shariah_structure":"Amanah","description":"Specialized escrow account for agricultural supply chain financing and crop cycle management.","features":["Crop cycle aligned terms","Supply chain integration","Government subsidy compatible","Seasonal flexibility"],"profit_rate":null,"eligibility":"Licensed agro businesses","currencies":["AED"]},
+    {"code":"PRD-AGRO-FIN","name":"Agro Working Capital","category":"agro","shariah_flag":true,"shariah_structure":"Murabahah","description":"Working capital financing tailored for agricultural businesses with seasonal cash flow patterns.","features":["Seasonal repayment schedules","Up to AED 5M facility","6-24 month tenor","Grace period available"],"profit_rate":"6.5% p.a. indicative","eligibility":"Agro businesses with 2+ years","currencies":["AED"]},
+    {"code":"PRD-AQUA-01","name":"Aqua Trading Current","category":"aqua","shariah_flag":true,"shariah_structure":"Wadiah","description":"Specialized current account for aquaculture and fisheries businesses.","features":["Vessel financing ready","Export LC integration","Catch cycle management","Government subsidy compatible"],"profit_rate":null,"eligibility":"Licensed fisheries","currencies":["AED","USD"]},
+    {"code":"PRD-DFI-01","name":"DFI Development Account","category":"dfi","shariah_flag":true,"shariah_structure":"Qard Hasan","description":"Development finance account for non-commercial projects and social impact initiatives.","features":["Zero profit charge","Government-backed","Social impact tracking","Multi-disbursement"],"profit_rate":"0% (Qard Hasan)","eligibility":"Approved DFI projects","currencies":["AED"]}
+  ],
+  "signatories": [
+    {"id":"SIG-001","entityId":"ENT-001","userId":"USR-002","name":"Mohammed Al-Farsi","email":"m.alfarsi@greenfarms.ae","role":"primary","approval_limit":500000.00,"currency":"AED","status":"active","added_at":"2025-08-20T00:00:00Z"},
+    {"id":"SIG-002","entityId":"ENT-001","userId":"USR-004","name":"Omar Khalil","email":"omar.k@greenfarms.ae","role":"maker","approval_limit":50000.00,"currency":"AED","status":"active","added_at":"2025-09-01T00:00:00Z"},
+    {"id":"SIG-003","entityId":"ENT-002","userId":"USR-002","name":"Mohammed Al-Farsi","email":"m.alfarsi@greenfarms.ae","role":"primary","approval_limit":200000.00,"currency":"USD","status":"active","added_at":"2025-10-15T00:00:00Z"}
+  ],
+  "beneficiaries": [
+    {"id":"BEN-001","customerId":"CUST-1001","name":"Khalid Bin Saeed","bankName":"KAF Bank","accountNumber":"4001500100001","iban":"AE070335566778899001122","type":"intra-bank","nickname":"Khalid"},
+    {"id":"BEN-002","customerId":"CUST-1001","name":"Sara Al-Maktoum","bankName":"Emirates NBD","accountNumber":"1017654321001","iban":"AE460260001017654321001","type":"inter-bank","nickname":"Sara - ENBD"},
+    {"id":"BEN-003","customerId":"CUST-2001","name":"AgriTech Solutions FZE","bankName":"ADCB","accountNumber":"2033001122334","iban":"AE370380002033001122334","type":"inter-bank","nickname":"AgriTech"},
+    {"id":"BEN-004","customerId":"CUST-2001","name":"BioGrow DMCC","bankName":"Mashreq Bank","accountNumber":"5501998877665","iban":"AE680460005501998877665","type":"inter-bank","nickname":"BioGrow"}
+  ],
+  "notifications": [
+    {"id":"NOT-001","userId":"USR-002","type":"approval","title":"Payroll Batch Pending Approval","message":"Omar Khalil submitted March 2026 payroll (AED 25,000) for your approval.","read":false,"createdAt":"2026-03-13T08:05:00Z","link":"#approvals"},
+    {"id":"NOT-002","userId":"USR-002","type":"approval","title":"Supplier Payment Pending","message":"Payment of AED 42,000 to AgriTech Solutions requires your approval.","read":false,"createdAt":"2026-03-12T09:05:00Z","link":"#approvals"},
+    {"id":"NOT-003","userId":"USR-002","type":"transaction","title":"Payment Received","message":"AED 120,000 received from Al Khaleej Foods LLC (INV-2026-0038).","read":true,"createdAt":"2026-03-12T14:05:00Z","link":"#accounts/ACC-3001"},
+    {"id":"NOT-004","userId":"USR-001","type":"transaction","title":"Salary Credited","message":"AED 5,000 salary credited to your savings account.","read":false,"createdAt":"2026-03-13T08:20:00Z","link":"#accounts/ACC-2001"},
+    {"id":"NOT-005","userId":"USR-001","type":"alert","title":"Low Balance Alert","message":"Your current account balance is below AED 5,000.","read":true,"createdAt":"2026-03-12T10:30:00Z","link":"#accounts/ACC-2002"},
+    {"id":"NOT-006","userId":"USR-003","type":"system","title":"KYC Expiry Warning","message":"Customer Khalid Bin Saeed (CUST-4001) KYC has expired. Action required.","read":false,"createdAt":"2026-03-12T08:00:00Z","link":"#admin/kyc"},
+    {"id":"NOT-007","userId":"USR-003","type":"approval","title":"New Signatory Request","message":"Mohammed Al-Farsi requested to add Layla Ahmed as signatory for GreenFarms Agro.","read":false,"createdAt":"2026-03-11T11:05:00Z","link":"#approvals"},
+    {"id":"NOT-008","userId":"USR-002","type":"system","title":"Scheduled Payment Reminder","message":"Upcoming payment of AED 15,500 for Equipment Lease due tomorrow.","read":true,"createdAt":"2026-03-09T08:00:00Z","link":"#payments"}
+  ],
+  "auditLogs": [
+    {"id":"AUD-001","timestamp":"2026-03-13T08:05:00Z","userId":"USR-004","userName":"Omar Khalil","action":"UPLOAD_BATCH","resource":"PB-001","details":"Uploaded payroll batch - March 2026 (AED 25,000, 3 records)","ipAddress":"10.0.1.45","status":"success"},
+    {"id":"AUD-002","timestamp":"2026-03-12T14:02:00Z","userId":"USR-002","userName":"Mohammed Al-Farsi","action":"LOGIN","resource":"SESSION","details":"Biometric login from registered device","ipAddress":"10.0.1.22","status":"success"},
+    {"id":"AUD-003","timestamp":"2026-03-12T09:00:00Z","userId":"USR-004","userName":"Omar Khalil","action":"CREATE_PAYMENT","resource":"PMT-005","details":"Created supplier payment - AgriTech Solutions (AED 42,000)","ipAddress":"10.0.1.45","status":"success"},
+    {"id":"AUD-004","timestamp":"2026-03-11T11:00:00Z","userId":"USR-002","userName":"Mohammed Al-Farsi","action":"REQUEST_SIGNATORY","resource":"SIG-REQ-001","details":"Requested addition of Layla Ahmed as signatory","ipAddress":"10.0.1.22","status":"success"},
+    {"id":"AUD-005","timestamp":"2026-03-10T16:30:00Z","userId":"USR-003","userName":"Fatima Hassan","action":"KYC_REVIEW","resource":"CUST-2001","details":"Reviewed KYC documents for GreenFarms Agro LLC","ipAddress":"10.0.2.10","status":"success"},
+    {"id":"AUD-006","timestamp":"2026-03-08T10:05:00Z","userId":"USR-002","userName":"Mohammed Al-Farsi","action":"APPROVE_PAYMENT","resource":"PMT-007","details":"Approved import payment to Global Seeds (USD 18,000)","ipAddress":"10.0.1.22","status":"success"},
+    {"id":"AUD-007","timestamp":"2026-03-07T16:30:00Z","userId":"USR-002","userName":"Mohammed Al-Farsi","action":"APPROVE_PAYMENT","resource":"PMT-006","details":"Approved Takaful insurance premium (AED 8,700)","ipAddress":"10.0.1.22","status":"success"},
+    {"id":"AUD-008","timestamp":"2026-03-07T09:15:00Z","userId":"USR-001","userName":"Ayesha Karim","action":"TRANSFER","resource":"TRF-20260307","details":"P2P transfer to Khalid Bin Saeed (AED 500)","ipAddress":"192.168.1.100","status":"success"},
+    {"id":"AUD-009","timestamp":"2026-03-06T14:00:00Z","userId":"USR-003","userName":"Fatima Hassan","action":"ROLE_UPDATE","resource":"USR-004","details":"Updated Omar Khalil role permissions - added bulk upload","ipAddress":"10.0.2.10","status":"success"},
+    {"id":"AUD-010","timestamp":"2026-03-05T10:00:00Z","userId":"USR-003","userName":"Fatima Hassan","action":"ONBOARD_CUSTOMER","resource":"CUST-4001","details":"Initiated retail onboarding for Khalid Bin Saeed","ipAddress":"10.0.2.10","status":"success"}
+  ],
+  "receivables": [
+    {"id":"REC-001","entityId":"ENT-001","customer":"Al Khaleej Foods LLC","invoiceNumber":"INV-2026-0042","amount":45000.00,"currency":"AED","issueDate":"2026-02-15","dueDate":"2026-04-15","status":"outstanding","agingBucket":"current"},
+    {"id":"REC-002","entityId":"ENT-001","customer":"Fresh Foods Co.","invoiceNumber":"INV-2026-0039","amount":28000.00,"currency":"AED","issueDate":"2026-01-20","dueDate":"2026-03-20","status":"outstanding","agingBucket":"30days"},
+    {"id":"REC-003","entityId":"ENT-001","customer":"Desert Harvest Trading","invoiceNumber":"INV-2025-0098","amount":15500.00,"currency":"AED","issueDate":"2025-12-10","dueDate":"2026-02-10","status":"overdue","agingBucket":"60days"},
+    {"id":"REC-004","entityId":"ENT-001","customer":"Oman Fresh Markets","invoiceNumber":"INV-2025-0085","amount":22000.00,"currency":"AED","issueDate":"2025-11-05","dueDate":"2026-01-05","status":"overdue","agingBucket":"90plus"},
+    {"id":"REC-005","entityId":"ENT-002","customer":"Saudi Fresh Markets","invoiceNumber":"INV-2026-0015","amount":45000.00,"currency":"USD","issueDate":"2026-02-28","dueDate":"2026-04-28","status":"outstanding","agingBucket":"current"},
+    {"id":"REC-006","entityId":"ENT-001","customer":"UAE Supermarkets Group","invoiceNumber":"INV-2026-0044","amount":67000.00,"currency":"AED","issueDate":"2026-03-01","dueDate":"2026-05-01","status":"outstanding","agingBucket":"current"}
+  ],
+  "scheduledPayments": [
+    {"id":"SCHED-001","entityId":"ENT-001","accountId":"ACC-3001","beneficiary":"Emirates Equipment Leasing","amount":15500.00,"currency":"AED","frequency":"quarterly","nextDate":"2026-06-10","narration":"Equipment Lease - Q2 2026","status":"active"},
+    {"id":"SCHED-002","entityId":"ENT-001","accountId":"ACC-3001","beneficiary":"Dubai Municipality","amount":2800.00,"currency":"AED","frequency":"monthly","nextDate":"2026-04-01","narration":"Municipal fees","status":"active"},
+    {"id":"SCHED-003","customerId":"CUST-1001","accountId":"ACC-2001","beneficiary":"Al Reem Properties","amount":1200.00,"currency":"AED","frequency":"monthly","nextDate":"2026-04-01","narration":"Rent - Apr 2026","status":"active"},
+    {"id":"SCHED-004","customerId":"CUST-1001","accountId":"ACC-2001","beneficiary":"DEWA","amount":85.50,"currency":"AED","frequency":"monthly","nextDate":"2026-04-10","narration":"DEWA Utility","status":"active"}
+  ],
+  "cashFlow": {
+    "ENT-001": {
+      "months": ["Oct 2025","Nov 2025","Dec 2025","Jan 2026","Feb 2026","Mar 2026"],
+      "inflows": [380000, 420000, 350000, 410000, 455000, 496400],
+      "outflows": [310000, 380000, 395000, 345000, 400000, 361400]
+    }
+  }
+}
