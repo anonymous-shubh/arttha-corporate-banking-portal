@@ -65,7 +65,7 @@ export async function render() {
             <label class="form-label">Amount</label>
             <div style="display:flex;gap:8px">
               <select class="form-select" style="width:80px" id="pay-currency">
-                <option>AED</option><option>USD</option><option>EUR</option><option>GBP</option>
+                <option>USD</option><option>EUR</option><option>GBP</option><option>AED</option>
               </select>
               <input type="number" class="form-input" id="pay-amount" placeholder="0.00" step="0.01" style="flex:1">
             </div>
@@ -147,7 +147,7 @@ export async function render() {
       showToast('Validation Error', 'Please enter a valid amount', 'error');
       return;
     }
-    showToast('Payment Submitted', `Payment of ${container.querySelector('#pay-currency')?.value || 'AED'} ${parseFloat(amount).toFixed(2)} has been submitted for processing`, 'success');
+    showToast('Payment Submitted', `Payment of ${container.querySelector('#pay-currency')?.value || 'USD'} ${parseFloat(amount).toFixed(2)} has been submitted for processing`, 'success');
   });
 
   return container;

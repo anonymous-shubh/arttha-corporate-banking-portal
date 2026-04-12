@@ -38,19 +38,19 @@ export async function render() {
       <div class="card"><div class="stat-card">
         <div class="stat-card__icon stat-card__icon--primary">${icon('wallet', 20)}</div>
         <div class="stat-card__label">Total Cash Position</div>
-        <div class="stat-card__value">${formatCurrency(totalCash, 'AED')}</div>
+        <div class="stat-card__value">${formatCurrency(totalCash, 'USD')}</div>
         <div class="stat-card__change stat-card__change--up">${icon('trendingUp', 14)} Across ${accounts.length} accounts</div>
       </div></div>
       <div class="card"><div class="stat-card">
         <div class="stat-card__icon stat-card__icon--warning">${icon('clock', 20)}</div>
         <div class="stat-card__label">Outstanding Receivables</div>
-        <div class="stat-card__value">${formatCurrency(totalReceivables, 'AED')}</div>
+        <div class="stat-card__value">${formatCurrency(totalReceivables, 'USD')}</div>
         <div class="stat-card__change">${receivables.length} invoices</div>
       </div></div>
       <div class="card"><div class="stat-card">
         <div class="stat-card__icon stat-card__icon--danger">${icon('alertCircle', 20)}</div>
         <div class="stat-card__label">Overdue (60+ days)</div>
-        <div class="stat-card__value">${formatCurrency(aging['60days'] + aging['90plus'], 'AED')}</div>
+        <div class="stat-card__value">${formatCurrency(aging['60days'] + aging['90plus'], 'USD')}</div>
         <div class="stat-card__change stat-card__change--down">${icon('trendingDown', 14)} Needs attention</div>
       </div></div>
     </div>
