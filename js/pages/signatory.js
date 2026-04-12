@@ -56,11 +56,11 @@ export async function render() {
           </thead>
           <tbody>
             ${[
-              { type: 'Intra-bank Transfer', range: 'Up to AED 50,000', required: '1', rule: 'Any A or B' },
-              { type: 'Intra-bank Transfer', range: 'AED 50,001 – 500,000', required: '2', rule: 'One A + One (A or B)' },
-              { type: 'Intra-bank Transfer', range: 'Above AED 500,000', required: '2', rule: 'Two A signatories' },
-              { type: 'Interbank Transfer', range: 'Up to AED 100,000', required: '2', rule: 'One A + One (A or B)' },
-              { type: 'Interbank Transfer', range: 'Above AED 100,000', required: '2', rule: 'Two A signatories' },
+              { type: 'Intra-bank Transfer', range: 'Up to $50,000', required: '1', rule: 'Any A or B' },
+              { type: 'Intra-bank Transfer', range: '$50,001 – $500,000', required: '2', rule: 'One A + One (A or B)' },
+              { type: 'Intra-bank Transfer', range: 'Above $500,000', required: '2', rule: 'Two A signatories' },
+              { type: 'Interbank Transfer', range: 'Up to $100,000', required: '2', rule: 'One A + One (A or B)' },
+              { type: 'Interbank Transfer', range: 'Above $100,000', required: '2', rule: 'Two A signatories' },
               { type: 'Bulk Payment', range: 'Any amount', required: '2', rule: 'One A + One A (dual authorization)' },
               { type: 'Beneficiary Management', range: 'N/A', required: '1', rule: 'Any A signatory' },
             ].map(row => `
@@ -119,7 +119,7 @@ export async function render() {
             </div>
           </div>
           <div class="form-group">
-            <label class="form-label">Transaction Limit (AED)</label>
+            <label class="form-label">Transaction Limit (USD)</label>
             <input type="number" class="form-input" id="sig-limit" placeholder="e.g. 500000">
           </div>
         </div>
@@ -198,7 +198,7 @@ function renderSignatoryCards(signatories) {
           </div>
           <div>
             <div style="color:var(--color-text-tertiary)">Limit</div>
-            <div style="font-weight:500">${s.currency || 'AED'} ${(s.approval_limit || s.transactionLimit || 0).toLocaleString()}</div>
+            <div style="font-weight:500">${s.currency || 'USD'} ${(s.approval_limit || s.transactionLimit || 0).toLocaleString()}</div>
           </div>
         </div>
         <div style="font-size:12px;color:var(--color-text-tertiary);margin-bottom:4px">

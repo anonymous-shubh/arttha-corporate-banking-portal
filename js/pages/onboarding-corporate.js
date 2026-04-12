@@ -94,20 +94,20 @@ function getStep(step) {
           `).join('')}
         </div>
       </div>
-      <div class="form-row mt-4"><div class="form-group"><label class="form-label">Primary Currency</label><select class="form-select"><option>AED</option><option>USD</option><option>EUR</option></select></div><div class="form-group"><label class="form-label">Expected Monthly Turnover</label><select class="form-select"><option>Below AED 100,000</option><option>AED 100,000 - 500,000</option><option>AED 500,000 - 1,000,000</option><option>Above AED 1,000,000</option></select></div></div>`;
+      <div class="form-row mt-4"><div class="form-group"><label class="form-label">Primary Currency</label><select class="form-select"><option>USD</option><option>EUR</option><option>GBP</option><option>AED</option></select></div><div class="form-group"><label class="form-label">Expected Monthly Turnover</label><select class="form-select"><option>Below $100,000</option><option>$100,000 - $500,000</option><option>$500,000 - $1,000,000</option><option>Above $1,000,000</option></select></div></div>`;
 
     case 4: return `
       <h3 class="mb-4">Signatory Setup</h3>
       <div class="card mb-4" style="background:var(--color-bg-secondary)"><div class="card__body">
         <div class="form-row"><div class="form-group"><label class="form-label">Signatory Name</label><input class="form-input" placeholder="Full name"></div><div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" placeholder="email@company.com"></div></div>
-        <div class="form-row"><div class="form-group"><label class="form-label">Role</label><select class="form-select"><option>Primary Signatory</option><option>Secondary Signatory</option><option>Maker</option><option>Checker</option></select></div><div class="form-group"><label class="form-label">Approval Limit (AED)</label><input type="number" class="form-input" placeholder="500000"></div></div>
+        <div class="form-row"><div class="form-group"><label class="form-label">Role</label><select class="form-select"><option>Primary Signatory</option><option>Secondary Signatory</option><option>Maker</option><option>Checker</option></select></div><div class="form-group"><label class="form-label">Approval Limit (USD)</label><input type="number" class="form-input" placeholder="500000"></div></div>
       </div></div>
       <button class="btn btn--secondary btn--sm">${icon('plus', 14)} Add Signatory</button>
       <div class="mt-6"><h4 class="mb-3">Approval Matrix</h4>
         <table class="data-table"><thead><tr><th>Payment Range</th><th>Required Signatories</th></tr></thead><tbody>
-          <tr><td>Up to AED 10,000</td><td>1 signatory (any)</td></tr>
-          <tr><td>AED 10,001 - 100,000</td><td>2 signatories</td></tr>
-          <tr><td>Above AED 100,000</td><td>Primary + 1 secondary</td></tr>
+          <tr><td>Up to $10,000</td><td>1 signatory (any)</td></tr>
+          <tr><td>$10,001 – $100,000</td><td>2 signatories</td></tr>
+          <tr><td>Above $100,000</td><td>Primary + 1 secondary</td></tr>
         </tbody></table>
       </div>`;
 

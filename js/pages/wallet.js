@@ -30,7 +30,7 @@ export async function render() {
               ${icon('wallet', 22)}
             </div>
           </div>
-          <div style="font-size:36px;font-weight:700;margin-bottom:8px">${formatCurrency(15420.50, 'AED')}</div>
+          <div style="font-size:36px;font-weight:700;margin-bottom:8px">${formatCurrency(15420.50, 'USD')}</div>
           <div style="font-size:13px;opacity:0.75">Wallet ID: WAL-${walletNum}-001</div>
         </div>
       </div>
@@ -71,11 +71,11 @@ export async function render() {
         <div class="card__header"><span class="card__title">Recent Wallet Activity</span></div>
         <div class="card__body" style="padding:0">
           ${[
-            { desc: 'Coffee Shop - Al Wahda Mall', amount: -12.50, time: '2 hours ago', icon: 'shoppingBag' },
+            { desc: 'Morning Brew Coffee', amount: -12.50, time: '2 hours ago', icon: 'shoppingBag' },
             { desc: 'Top Up from Savings', amount: 500, time: 'Yesterday', icon: 'plus' },
-            { desc: 'Careem Ride', amount: -32.00, time: 'Yesterday', icon: 'activity' },
-            { desc: 'Du Mobile Recharge', amount: -55.00, time: '2 days ago', icon: 'globe' },
-            { desc: 'Received from Ahmed K.', amount: 250, time: '3 days ago', icon: 'download' },
+            { desc: 'Uber Ride', amount: -32.00, time: 'Yesterday', icon: 'activity' },
+            { desc: 'AT&T Mobile Plan', amount: -55.00, time: '2 days ago', icon: 'globe' },
+            { desc: 'Received from Michael K.', amount: 250, time: '3 days ago', icon: 'download' },
           ].map(tx => `
             <div style="display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid var(--color-border)">
               <div style="width:36px;height:36px;border-radius:10px;background:var(--color-${tx.amount > 0 ? 'success' : 'danger'}-50);color:var(--color-${tx.amount > 0 ? 'success' : 'danger'});display:flex;align-items:center;justify-content:center;flex-shrink:0">
@@ -85,7 +85,7 @@ export async function render() {
                 <div style="font-size:13px;font-weight:500">${tx.desc}</div>
                 <div style="font-size:11px;color:var(--color-text-tertiary)">${tx.time}</div>
               </div>
-              <div style="font-weight:600;font-size:14px;color:var(--color-${tx.amount > 0 ? 'success' : 'text-primary'})">${tx.amount > 0 ? '+' : ''}${formatCurrency(Math.abs(tx.amount), 'AED')}</div>
+              <div style="font-weight:600;font-size:14px;color:var(--color-${tx.amount > 0 ? 'success' : 'text-primary'})">${tx.amount > 0 ? '+' : ''}${formatCurrency(Math.abs(tx.amount), 'USD')}</div>
             </div>
           `).join('')}
         </div>
@@ -115,8 +115,8 @@ export async function render() {
           <div class="card__header"><span class="card__title">Offers</span></div>
           <div class="card__body">
             ${[
-              { title: '10% Cashback at Carrefour', expiry: 'Expires Mar 31', color: 'success' },
-              { title: 'Free transfer to any bank', expiry: 'Expires Apr 15', color: 'accent' },
+              { title: '5% Cashback at Whole Foods', expiry: 'Expires Apr 30', color: 'success' },
+              { title: 'Free transfer to any bank', expiry: 'Expires May 15', color: 'accent' },
             ].map(offer => `
               <div style="padding:12px;background:var(--color-${offer.color}-50);border-radius:var(--radius-md);margin-bottom:8px">
                 <div style="font-size:13px;font-weight:600;color:var(--color-${offer.color}-dark)">${offer.title}</div>

@@ -166,7 +166,7 @@ function showPreview(container) {
   container.querySelector('#preview-summary').textContent =
     `${parsedData.rows.length} records`;
   container.querySelector('#preview-totals').textContent =
-    `Total: ${formatCurrency(totalAmount, 'AED')} — ${parsedData.rows.length} payment${parsedData.rows.length !== 1 ? 's' : ''}`;
+    `Total: ${formatCurrency(totalAmount, 'USD')} — ${parsedData.rows.length} payment${parsedData.rows.length !== 1 ? 's' : ''}`;
 
   // Errors
   if (parsedData.errors.length > 0) {
@@ -206,7 +206,7 @@ async function submitBatch(container) {
     uploaded_by_name: user.name,
     uploaded_at: new Date().toISOString(),
     total_amount: totalAmount,
-    currency: 'AED',
+    currency: 'USD',
     total_records: parsedData.rows.length,
     valid_records: parsedData.rows.length,
     invalid_records: 0,
@@ -223,8 +223,8 @@ async function submitBatch(container) {
     requester: user.userId,
     requesterName: user.name,
     amount: totalAmount,
-    currency: 'AED',
-    description: `Bulk Payment - ${parsedData.rows.length} records (${formatCurrency(totalAmount, 'AED')})`,
+    currency: 'USD',
+    description: `Bulk Payment - ${parsedData.rows.length} records (${formatCurrency(totalAmount, 'USD')})`,
     status: 'pending',
     createdAt: new Date().toISOString(),
     approvalChain: [{ signatory: null, name: null, status: 'pending', timestamp: null }],
