@@ -1,0 +1,640 @@
+{
+  "users": [
+    {
+      "id": "USR-001",
+      "name": "Sarah Mitchell",
+      "email": "sarah.m@example.com",
+      "role": "retail",
+      "avatar": null,
+      "customerId": "CUST-1001",
+      "deviceId": "DEV-SM-001"
+    },
+    {
+      "id": "USR-002",
+      "name": "James Hartwell",
+      "email": "j.hartwell@vertexgroup.com",
+      "role": "corporate",
+      "avatar": null,
+      "customerId": "CUST-2001",
+      "entities": ["ENT-001", "ENT-002"],
+      "deviceId": "DEV-JH-001"
+    },
+    {
+      "id": "USR-003",
+      "name": "Elena Vasquez",
+      "email": "elena.v@arttha.bank",
+      "role": "admin",
+      "avatar": null,
+      "customerId": null,
+      "deviceId": "DEV-EV-001"
+    },
+    {
+      "id": "USR-004",
+      "name": "David Chen",
+      "email": "d.chen@vertexgroup.com",
+      "role": "corporate",
+      "avatar": null,
+      "customerId": "CUST-2001",
+      "entities": ["ENT-001"],
+      "deviceId": "DEV-DC-001"
+    }
+  ],
+  "customers": [
+    {
+      "id": "CUST-1001",
+      "type": "retail",
+      "name": "Sarah Mitchell",
+      "dob": "1990-03-22",
+      "id_type": "passport",
+      "id_number": "US7891234",
+      "nationality": "US",
+      "kyc_status": "verified",
+      "kyc_progress": 100,
+      "email": "sarah.m@example.com",
+      "mobile": "+1-415-555-0142",
+      "address": "340 Pine Street, Apt 8C, San Francisco, CA 94104",
+      "accounts": ["ACC-2001", "ACC-2002"],
+      "created_at": "2025-04-10T10:00:00Z"
+    },
+    {
+      "id": "CUST-2001",
+      "type": "business",
+      "name": "Vertex Industries Group",
+      "registration_number": "REG-US-77843",
+      "industry": "Manufacturing & Technology",
+      "incorporation_date": "2015-09-01",
+      "kyc_status": "verified",
+      "kyc_progress": 100,
+      "email": "treasury@vertexgroup.com",
+      "mobile": "+1-212-555-0180",
+      "address": "1 World Trade Center, Suite 4200, New York, NY 10007",
+      "accounts": ["ACC-3001", "ACC-3002", "ACC-3003"],
+      "entities": ["ENT-001", "ENT-002"],
+      "created_at": "2025-09-15T09:00:00Z"
+    },
+    {
+      "id": "CUST-3001",
+      "type": "business",
+      "name": "NexCore Logistics LLC",
+      "registration_number": "REG-US-44921",
+      "industry": "Supply Chain & Logistics",
+      "incorporation_date": "2018-02-14",
+      "kyc_status": "verified",
+      "kyc_progress": 100,
+      "email": "finance@nexcorelogistics.com",
+      "mobile": "+1-312-555-0197",
+      "address": "200 S Michigan Ave, Suite 1800, Chicago, IL 60604",
+      "accounts": ["ACC-4001"],
+      "entities": ["ENT-003"],
+      "created_at": "2025-06-20T11:30:00Z"
+    },
+    {
+      "id": "CUST-4001",
+      "type": "retail",
+      "name": "Marcus Rodriguez",
+      "dob": "1985-07-15",
+      "id_type": "drivers_license",
+      "id_number": "DL-CA-9841022",
+      "nationality": "US",
+      "kyc_status": "pending",
+      "kyc_progress": 70,
+      "email": "marcus.r@example.com",
+      "mobile": "+1-310-555-0166",
+      "address": "825 Wilshire Blvd, Apt 3D, Los Angeles, CA 90017",
+      "accounts": ["ACC-5001"],
+      "created_at": "2026-01-12T14:00:00Z"
+    }
+  ],
+  "entities": [
+    {
+      "id": "ENT-001",
+      "customerId": "CUST-2001",
+      "name": "Vertex Industries LLC",
+      "regNumber": "REG-US-77843-01",
+      "type": "LLC",
+      "industry": "Industrial Manufacturing",
+      "country": "US"
+    },
+    {
+      "id": "ENT-002",
+      "customerId": "CUST-2001",
+      "name": "Vertex Global Trading Inc.",
+      "regNumber": "REG-US-77843-02",
+      "type": "Corporation",
+      "industry": "Import / Export",
+      "country": "US"
+    },
+    {
+      "id": "ENT-003",
+      "customerId": "CUST-3001",
+      "name": "NexCore Logistics LLC",
+      "regNumber": "REG-US-44921",
+      "type": "LLC",
+      "industry": "Supply Chain & Logistics",
+      "country": "US"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "ACC-2001",
+      "customerId": "CUST-1001",
+      "entityId": null,
+      "name": "Premium Savings",
+      "account_type": "savings",
+      "accountNumber": "100120010001",
+      "iban": "US29ARTH0001100120010001",
+      "currency": "USD",
+      "balance": 24850.75,
+      "available_balance": 24350.75,
+      "product_code": "PRD-SAV-PREM",
+      "status": "active",
+      "opened_date": "2025-04-10"
+    },
+    {
+      "id": "ACC-2002",
+      "customerId": "CUST-1001",
+      "entityId": null,
+      "name": "Everyday Checking",
+      "account_type": "checking",
+      "accountNumber": "100120010002",
+      "iban": "US29ARTH0001100120010002",
+      "currency": "USD",
+      "balance": 6140.20,
+      "available_balance": 6140.20,
+      "product_code": "PRD-CHK-STD",
+      "status": "active",
+      "opened_date": "2025-04-10"
+    },
+    {
+      "id": "ACC-3001",
+      "customerId": "CUST-2001",
+      "entityId": "ENT-001",
+      "name": "Vertex Operating Account",
+      "account_type": "checking",
+      "accountNumber": "200130010001",
+      "iban": "US29ARTH0001200130010001",
+      "currency": "USD",
+      "balance": 1240500.00,
+      "available_balance": 1180000.00,
+      "product_code": "PRD-BIZ-OPS",
+      "status": "active",
+      "opened_date": "2025-09-15"
+    },
+    {
+      "id": "ACC-3002",
+      "customerId": "CUST-2001",
+      "entityId": "ENT-001",
+      "name": "Capital Reserve",
+      "account_type": "savings",
+      "accountNumber": "200130010002",
+      "iban": "US29ARTH0001200130010002",
+      "currency": "USD",
+      "balance": 850000.00,
+      "available_balance": 850000.00,
+      "product_code": "PRD-BIZ-SAV",
+      "status": "active",
+      "opened_date": "2025-09-15"
+    },
+    {
+      "id": "ACC-3003",
+      "customerId": "CUST-2001",
+      "entityId": "ENT-002",
+      "name": "Global Trading FX Account",
+      "account_type": "checking",
+      "accountNumber": "200230020001",
+      "iban": "US29ARTH0001200230020001",
+      "currency": "EUR",
+      "balance": 340000.00,
+      "available_balance": 340000.00,
+      "product_code": "PRD-FX-MULTI",
+      "status": "active",
+      "opened_date": "2025-10-01"
+    },
+    {
+      "id": "ACC-4001",
+      "customerId": "CUST-3001",
+      "entityId": "ENT-003",
+      "name": "NexCore Operations",
+      "account_type": "checking",
+      "accountNumber": "300140010001",
+      "iban": "US29ARTH0001300140010001",
+      "currency": "USD",
+      "balance": 315000.00,
+      "available_balance": 290000.00,
+      "product_code": "PRD-BIZ-OPS",
+      "status": "active",
+      "opened_date": "2025-06-20"
+    },
+    {
+      "id": "ACC-5001",
+      "customerId": "CUST-4001",
+      "entityId": null,
+      "name": "Marcus Checking",
+      "account_type": "checking",
+      "accountNumber": "400150010001",
+      "iban": "US29ARTH0001400150010001",
+      "currency": "USD",
+      "balance": 8250.40,
+      "available_balance": 8250.40,
+      "product_code": "PRD-CHK-STD",
+      "status": "active",
+      "opened_date": "2026-01-12"
+    }
+  ],
+  "transactions": [
+    {"id":"TX-001","account_id":"ACC-2001","date":"2026-04-10T08:15:00Z","amount":5500.00,"currency":"USD","type":"credit","status":"completed","narration":"Direct Deposit — Salesforce Inc Payroll","category":"income","reference":"SAL-20260410-001","counterparty":"Salesforce Inc.","running_balance":24850.75},
+    {"id":"TX-002","account_id":"ACC-2001","date":"2026-04-09T14:30:00Z","amount":-189.50,"currency":"USD","type":"debit","status":"completed","narration":"Whole Foods Market — Grocery","category":"groceries","reference":"POS-20260409-042","counterparty":"Whole Foods Market","running_balance":19350.75},
+    {"id":"TX-003","account_id":"ACC-2001","date":"2026-04-08T09:00:00Z","amount":-2400.00,"currency":"USD","type":"debit","status":"completed","narration":"Rent Payment — Skyline Properties Apr 2026","category":"housing","reference":"TRF-20260408-001","counterparty":"Skyline Properties LLC","running_balance":19540.25},
+    {"id":"TX-004","account_id":"ACC-2001","date":"2026-04-07T16:45:00Z","amount":-128.40,"currency":"USD","type":"debit","status":"completed","narration":"PG&E — Utility Payment","category":"utilities","reference":"BILL-20260407-001","counterparty":"PG&E","running_balance":21940.25},
+    {"id":"TX-005","account_id":"ACC-2001","date":"2026-04-06T11:20:00Z","amount":-420.00,"currency":"USD","type":"debit","status":"completed","narration":"Amazon.com — Online Purchase","category":"shopping","reference":"ONL-20260406-003","counterparty":"Amazon.com","running_balance":22068.65},
+    {"id":"TX-006","account_id":"ACC-2001","date":"2026-04-05T10:00:00Z","amount":1200.00,"currency":"USD","type":"credit","status":"completed","narration":"Freelance Transfer — Marcus Rodriguez","category":"transfer","reference":"P2P-20260405-001","counterparty":"Marcus Rodriguez","running_balance":22488.65},
+    {"id":"TX-007","account_id":"ACC-2001","date":"2026-04-04T19:30:00Z","amount":-87.00,"currency":"USD","type":"debit","status":"completed","narration":"Nobu Restaurant — Dining","category":"dining","reference":"POS-20260404-018","counterparty":"Nobu San Francisco","running_balance":21288.65},
+    {"id":"TX-008","account_id":"ACC-2001","date":"2026-04-03T13:00:00Z","amount":-300.00,"currency":"USD","type":"debit","status":"completed","narration":"ATM Withdrawal — Chase Bank","category":"cash","reference":"ATM-20260403-004","counterparty":"ATM","running_balance":21375.65},
+    {"id":"TX-009","account_id":"ACC-2001","date":"2026-04-02T08:30:00Z","amount":-79.99,"currency":"USD","type":"debit","status":"completed","narration":"AT&T — Mobile Bill","category":"telecom","reference":"BILL-20260402-002","counterparty":"AT&T","running_balance":21675.65},
+    {"id":"TX-010","account_id":"ACC-2001","date":"2026-04-01T15:00:00Z","amount":2500.00,"currency":"USD","type":"credit","status":"completed","narration":"Consulting Payment — Apex Digital","category":"income","reference":"TRF-20260401-005","counterparty":"Apex Digital LLC","running_balance":21755.64},
+    {"id":"TX-011","account_id":"ACC-2002","date":"2026-04-09T10:00:00Z","amount":-500.00,"currency":"USD","type":"debit","status":"completed","narration":"Transfer to Savings","category":"transfer","reference":"INT-20260409-001","counterparty":"Self — Savings","running_balance":6140.20},
+    {"id":"TX-012","account_id":"ACC-2002","date":"2026-04-08T09:00:00Z","amount":5500.00,"currency":"USD","type":"credit","status":"completed","narration":"Direct Deposit — Salesforce Inc Payroll","category":"income","reference":"SAL-20260408-002","counterparty":"Salesforce Inc.","running_balance":6640.20},
+    {"id":"TX-020","account_id":"ACC-3001","date":"2026-04-10T09:10:00Z","amount":-185000.00,"currency":"USD","type":"debit","status":"pending","narration":"Payroll Batch #PB-001 — April Salaries","category":"payroll","reference":"PB-001","counterparty":"Multiple Employees","running_balance":1180000.00},
+    {"id":"TX-021","account_id":"ACC-3001","date":"2026-04-09T14:00:00Z","amount":320000.00,"currency":"USD","type":"credit","status":"completed","narration":"Client Payment — Global Dynamics Corp","category":"receivable","reference":"INV-2026-0055","counterparty":"Global Dynamics Corp","running_balance":1240500.00},
+    {"id":"TX-022","account_id":"ACC-3001","date":"2026-04-08T11:30:00Z","amount":-74000.00,"currency":"USD","type":"debit","status":"completed","narration":"Vendor Payment — Precision Parts Inc","category":"supplier","reference":"SUP-20260408-001","counterparty":"Precision Parts Inc.","running_balance":920500.00},
+    {"id":"TX-023","account_id":"ACC-3001","date":"2026-04-07T08:45:00Z","amount":-48000.00,"currency":"USD","type":"debit","status":"completed","narration":"Equipment Lease Q2 2026 — SiemensFS","category":"lease","reference":"LEASE-Q2-2026","counterparty":"Siemens Financial Services","running_balance":994500.00},
+    {"id":"TX-024","account_id":"ACC-3001","date":"2026-04-06T16:00:00Z","amount":215000.00,"currency":"USD","type":"credit","status":"completed","narration":"Client Payment — Meridian Energy Solutions","category":"receivable","reference":"INV-2026-0051","counterparty":"Meridian Energy Solutions","running_balance":1042500.00},
+    {"id":"TX-025","account_id":"ACC-3001","date":"2026-04-05T10:20:00Z","amount":-22500.00,"currency":"USD","type":"debit","status":"completed","narration":"Business Insurance Premium — Chubb Group","category":"insurance","reference":"INS-2026-002","counterparty":"Chubb Group Holdings","running_balance":827500.00},
+    {"id":"TX-026","account_id":"ACC-3001","date":"2026-04-04T09:00:00Z","amount":-9800.00,"currency":"USD","type":"debit","status":"completed","narration":"IT Infrastructure — AWS Cloud Services","category":"operations","reference":"OPS-20260404-001","counterparty":"Amazon Web Services","running_balance":850000.00},
+    {"id":"TX-027","account_id":"ACC-3001","date":"2026-04-03T13:45:00Z","amount":450000.00,"currency":"USD","type":"credit","status":"completed","narration":"DoD Contract Milestone — Phase 2 Delivery","category":"grant","reference":"DOD-VTXM-2026-P2","counterparty":"U.S. Department of Defense","running_balance":859800.00},
+    {"id":"TX-028","account_id":"ACC-3001","date":"2026-04-02T11:00:00Z","amount":-135000.00,"currency":"USD","type":"debit","status":"completed","narration":"Raw Materials — Titanium Alloy Corp","category":"inventory","reference":"PO-20260402-002","counterparty":"Titanium Alloy Corp","running_balance":409800.00},
+    {"id":"TX-029","account_id":"ACC-3001","date":"2026-04-01T15:30:00Z","amount":155000.00,"currency":"USD","type":"credit","status":"completed","narration":"Export Revenue — Bosch GmbH (Germany)","category":"receivable","reference":"EXP-20260401-001","counterparty":"Robert Bosch GmbH","running_balance":544800.00},
+    {"id":"TX-030","account_id":"ACC-3002","date":"2026-04-07T09:00:00Z","amount":50000.00,"currency":"USD","type":"credit","status":"completed","narration":"Transfer from Operating Account","category":"transfer","reference":"INT-20260407-001","counterparty":"Vertex Operating Account","running_balance":850000.00},
+    {"id":"TX-031","account_id":"ACC-3003","date":"2026-04-09T10:00:00Z","amount":85000.00,"currency":"EUR","type":"credit","status":"completed","narration":"Payment — Airbus SE Parts Supply Contract","category":"receivable","reference":"EXP-EU-20260409","counterparty":"Airbus SE","running_balance":340000.00},
+    {"id":"TX-032","account_id":"ACC-3003","date":"2026-04-06T14:30:00Z","amount":-42000.00,"currency":"EUR","type":"debit","status":"completed","narration":"Supplier — Herrenknecht AG (Components)","category":"supplier","reference":"IMP-20260406-001","counterparty":"Herrenknecht AG","running_balance":255000.00},
+    {"id":"TX-040","account_id":"ACC-4001","date":"2026-04-09T08:00:00Z","amount":-38000.00,"currency":"USD","type":"debit","status":"completed","narration":"Fleet Maintenance — NexCore Vehicles Q2","category":"operations","reference":"OPS-20260409-001","counterparty":"AutoServ Fleet Management","running_balance":277000.00},
+    {"id":"TX-041","account_id":"ACC-4001","date":"2026-04-08T16:00:00Z","amount":92000.00,"currency":"USD","type":"credit","status":"completed","narration":"3PL Contract — TechWave Semiconductor","category":"sales","reference":"CON-20260408-001","counterparty":"TechWave Semiconductor Inc.","running_balance":315000.00},
+    {"id":"TX-050","account_id":"ACC-5001","date":"2026-04-05T12:00:00Z","amount":1200.00,"currency":"USD","type":"credit","status":"completed","narration":"P2P Transfer from Sarah Mitchell","category":"transfer","reference":"P2P-20260405-001","counterparty":"Sarah Mitchell","running_balance":8250.40}
+  ],
+  "paymentBatches": [
+    {
+      "id": "PB-001",
+      "entityId": "ENT-001",
+      "corporate_id": "CUST-2001",
+      "name": "April 2026 Payroll",
+      "file_name": "payroll_apr2026.csv",
+      "uploaded_by": "USR-004",
+      "uploaded_by_name": "David Chen",
+      "uploaded_at": "2026-04-10T08:00:00Z",
+      "total_amount": 185000.00,
+      "currency": "USD",
+      "total_records": 4,
+      "valid_records": 4,
+      "invalid_records": 0,
+      "status": "pending_approval",
+      "items": [
+        {"emp_id":"E-001","name":"Angela Torres","account":"100120010010","amount":52000.00,"narration":"April 2026 salary — Engineering Lead"},
+        {"emp_id":"E-002","name":"Brian Nakamura","account":"100120010011","amount":48000.00,"narration":"April 2026 salary — Product Manager"},
+        {"emp_id":"E-003","name":"Claire Dubois","account":"100120010012","amount":45000.00,"narration":"April 2026 salary — Operations Director"},
+        {"emp_id":"E-004","name":"Eric Okonkwo","account":"100120010013","amount":40000.00,"narration":"April 2026 salary — Finance Analyst"}
+      ],
+      "approvals": [
+        {"by":"USR-002","name":"James Hartwell","role":"primary","status":"pending","timestamp":null}
+      ]
+    },
+    {
+      "id": "PB-002",
+      "entityId": "ENT-001",
+      "corporate_id": "CUST-2001",
+      "name": "March 2026 Payroll",
+      "file_name": "payroll_mar2026.csv",
+      "uploaded_by": "USR-004",
+      "uploaded_by_name": "David Chen",
+      "uploaded_at": "2026-03-10T08:00:00Z",
+      "total_amount": 181500.00,
+      "currency": "USD",
+      "total_records": 4,
+      "valid_records": 4,
+      "invalid_records": 0,
+      "status": "completed",
+      "items": [
+        {"emp_id":"E-001","name":"Angela Torres","account":"100120010010","amount":52000.00,"narration":"March 2026 salary — Engineering Lead"},
+        {"emp_id":"E-002","name":"Brian Nakamura","account":"100120010011","amount":46000.00,"narration":"March 2026 salary — Product Manager"},
+        {"emp_id":"E-003","name":"Claire Dubois","account":"100120010012","amount":45000.00,"narration":"March 2026 salary — Operations Director"},
+        {"emp_id":"E-004","name":"Eric Okonkwo","account":"100120010013","amount":38500.00,"narration":"March 2026 salary — Finance Analyst"}
+      ],
+      "approvals": [
+        {"by":"USR-002","name":"James Hartwell","role":"primary","status":"approved","timestamp":"2026-03-10T10:30:00Z"}
+      ]
+    },
+    {
+      "id": "PB-003",
+      "entityId": "ENT-002",
+      "corporate_id": "CUST-2001",
+      "name": "EU Supplier Payments — Apr 2026",
+      "file_name": "eu_suppliers_apr2026.csv",
+      "uploaded_by": "USR-004",
+      "uploaded_by_name": "David Chen",
+      "uploaded_at": "2026-04-08T11:00:00Z",
+      "total_amount": 127000.00,
+      "currency": "EUR",
+      "total_records": 3,
+      "valid_records": 3,
+      "invalid_records": 0,
+      "status": "completed",
+      "items": [
+        {"emp_id":"SUP-01","name":"Herrenknecht AG","account":"DE89370400440532013000","amount":42000.00,"narration":"Components delivery Q2"},
+        {"emp_id":"SUP-02","name":"Krones AG","account":"DE75512108001245126199","amount":55000.00,"narration":"Bottling equipment"},
+        {"emp_id":"SUP-03","name":"Voith GmbH","account":"DE02120300000000202051","amount":30000.00,"narration":"Turbine parts Apr 2026"}
+      ],
+      "approvals": [
+        {"by":"USR-002","name":"James Hartwell","role":"primary","status":"approved","timestamp":"2026-04-08T13:00:00Z"}
+      ]
+    }
+  ],
+  "approvals": [
+    {
+      "id": "APR-001",
+      "entityId": "ENT-001",
+      "type": "payment_batch",
+      "referenceId": "PB-001",
+      "requester": "USR-004",
+      "requesterName": "David Chen",
+      "amount": 185000.00,
+      "currency": "USD",
+      "description": "April 2026 Payroll — 4 employees",
+      "status": "pending",
+      "createdAt": "2026-04-10T08:05:00Z",
+      "approvalChain": [
+        {"signatory":"USR-002","name":"James Hartwell","status":"pending","timestamp":null}
+      ]
+    },
+    {
+      "id": "APR-002",
+      "entityId": "ENT-001",
+      "type": "payment",
+      "referenceId": "PMT-005",
+      "requester": "USR-004",
+      "requesterName": "David Chen",
+      "amount": 74000.00,
+      "currency": "USD",
+      "description": "Vendor Payment — Precision Parts Inc.",
+      "status": "pending",
+      "createdAt": "2026-04-09T09:00:00Z",
+      "approvalChain": [
+        {"signatory":"USR-002","name":"James Hartwell","status":"pending","timestamp":null}
+      ]
+    },
+    {
+      "id": "APR-003",
+      "entityId": "ENT-001",
+      "type": "payment",
+      "referenceId": "PMT-006",
+      "requester": "USR-004",
+      "requesterName": "David Chen",
+      "amount": 22500.00,
+      "currency": "USD",
+      "description": "Business Insurance Renewal — Chubb Group",
+      "status": "approved",
+      "createdAt": "2026-04-05T14:00:00Z",
+      "approvalChain": [
+        {"signatory":"USR-002","name":"James Hartwell","status":"approved","timestamp":"2026-04-05T16:30:00Z"}
+      ]
+    },
+    {
+      "id": "APR-004",
+      "entityId": "ENT-002",
+      "type": "payment",
+      "referenceId": "PMT-007",
+      "requester": "USR-002",
+      "requesterName": "James Hartwell",
+      "amount": 42000.00,
+      "currency": "EUR",
+      "description": "Supplier Payment — Herrenknecht AG (Components)",
+      "status": "approved",
+      "createdAt": "2026-04-06T10:00:00Z",
+      "approvalChain": [
+        {"signatory":"USR-002","name":"James Hartwell","status":"approved","timestamp":"2026-04-06T10:05:00Z"}
+      ]
+    },
+    {
+      "id": "APR-005",
+      "entityId": "ENT-001",
+      "type": "signatory",
+      "referenceId": "SIG-REQ-001",
+      "requester": "USR-002",
+      "requesterName": "James Hartwell",
+      "amount": null,
+      "currency": null,
+      "description": "Add new signatory — Rachel Kim (Limit: $100,000)",
+      "status": "pending",
+      "createdAt": "2026-04-08T11:00:00Z",
+      "approvalChain": [
+        {"signatory":"USR-003","name":"Elena Vasquez","status":"pending","timestamp":null}
+      ]
+    }
+  ],
+  "products": [
+    {
+      "code": "PRD-SAV-PREM",
+      "name": "Arttha Premium Savings",
+      "category": "deposits",
+      "shariah_flag": false,
+      "shariah_structure": null,
+      "description": "High-yield savings account with tiered APY rewards, automated savings rules, and real-time spending analytics.",
+      "features": [
+        "Up to 4.85% APY on balances above $10,000",
+        "Automated round-up savings rules",
+        "Real-time spending insights & budgeting",
+        "Zero monthly maintenance fees",
+        "FDIC insured up to $250,000",
+        "Instant transfer to checking"
+      ],
+      "profit_rate": "4.85% APY (tiered)",
+      "eligibility": "US residents, 18+. $500 minimum opening deposit.",
+      "currencies": ["USD"]
+    },
+    {
+      "code": "PRD-CHK-STD",
+      "name": "Arttha Everyday Checking",
+      "category": "deposits",
+      "shariah_flag": false,
+      "shariah_structure": null,
+      "description": "Full-featured digital checking account with no overdraft surprises, instant bill pay, and built-in fraud protection.",
+      "features": [
+        "No minimum balance requirement",
+        "Free instant bill pay & ACH transfers",
+        "55,000+ fee-free ATM network",
+        "Real-time debit card controls",
+        "Mobile check deposit",
+        "Zelle, ACH, and wire transfers included"
+      ],
+      "profit_rate": null,
+      "eligibility": "US residents, 18+. No minimum deposit.",
+      "currencies": ["USD"]
+    },
+    {
+      "code": "PRD-BIZ-OPS",
+      "name": "Business Operations Account",
+      "category": "business",
+      "shariah_flag": false,
+      "shariah_structure": null,
+      "description": "Enterprise-grade business checking designed for high-volume transaction businesses. Includes multi-user access, approval workflows, and treasury management integrations.",
+      "features": [
+        "Unlimited ACH and wire transfers",
+        "Multi-signatory approval workflows",
+        "ERP & accounting software integration (QuickBooks, SAP, Oracle)",
+        "Dedicated relationship manager",
+        "Bulk payroll processing (CSV/NACHA)",
+        "Real-time cash position dashboard"
+      ],
+      "profit_rate": null,
+      "eligibility": "US-registered businesses. $5,000 minimum average balance.",
+      "currencies": ["USD", "EUR", "GBP", "CAD"]
+    },
+    {
+      "code": "PRD-BIZ-SAV",
+      "name": "Business Capital Reserve",
+      "category": "business",
+      "shariah_flag": false,
+      "shariah_structure": null,
+      "description": "Competitive-yield business savings account to park operating reserves and earn meaningful returns with same-day liquidity.",
+      "features": [
+        "3.90% APY on balances above $50,000",
+        "Same-day liquidity — no lock-in",
+        "Automated sweep from operating account",
+        "Monthly interest compounding",
+        "FDIC insured to $250,000 (CDARS available for larger balances)",
+        "Corporate reporting & audit export"
+      ],
+      "profit_rate": "3.90% APY",
+      "eligibility": "US-registered businesses. $10,000 minimum opening balance.",
+      "currencies": ["USD"]
+    },
+    {
+      "code": "PRD-FX-MULTI",
+      "name": "Multi-Currency FX Account",
+      "category": "treasury",
+      "shariah_flag": false,
+      "shariah_structure": null,
+      "description": "Hold, send, and receive in 30+ currencies with competitive FX rates. Eliminate cross-border payment friction for international trade.",
+      "features": [
+        "30+ currencies in a single account",
+        "Interbank-rate FX with 0.5% spread",
+        "SWIFT & SEPA payment support",
+        "Hedging tools: forward contracts & FX options",
+        "Real-time FX rate alerts",
+        "Trade finance document upload"
+      ],
+      "profit_rate": null,
+      "eligibility": "Businesses with verified international operations.",
+      "currencies": ["USD", "EUR", "GBP", "JPY", "CAD", "AUD", "CHF", "SGD"]
+    },
+    {
+      "code": "PRD-WCL-001",
+      "name": "Working Capital Line of Credit",
+      "category": "credit",
+      "shariah_flag": false,
+      "shariah_structure": null,
+      "description": "Revolving credit line to bridge cash flow gaps between receivables and payables. Draw on demand, repay as revenue lands.",
+      "features": [
+        "Credit lines from $100K to $10M",
+        "Draw on-demand, no draw fees",
+        "Interest only on drawn balance",
+        "90-day and 180-day revolving terms",
+        "Integrated with Arttha AR dashboard",
+        "Collateral-optional for qualified businesses"
+      ],
+      "profit_rate": "Prime + 1.75% to Prime + 3.50%",
+      "eligibility": "2+ years in business. $500K+ annual revenue.",
+      "currencies": ["USD"]
+    },
+    {
+      "code": "PRD-TF-LC",
+      "name": "Trade Finance — Letters of Credit",
+      "category": "trade",
+      "shariah_flag": false,
+      "shariah_structure": null,
+      "description": "Documentary Letters of Credit (LC) for import and export transactions. Mitigate counterparty risk on international trade deals.",
+      "features": [
+        "Irrevocable LCs (SWIFT MT700/MT710)",
+        "Confirmed & standby LC options",
+        "Automated document checking (AI-powered)",
+        "Trade document storage & audit trail",
+        "Correspondent bank network in 120+ countries",
+        "Back-to-back LC structuring"
+      ],
+      "profit_rate": "0.25% — 0.75% of LC face value",
+      "eligibility": "Businesses with active international trade activity.",
+      "currencies": ["USD", "EUR", "GBP"]
+    },
+    {
+      "code": "PRD-TREAS-MM",
+      "name": "Treasury Money Market Account",
+      "category": "treasury",
+      "shariah_flag": false,
+      "shariah_structure": null,
+      "description": "Institutional money market account backed by US Treasury securities. Optimize idle cash without sacrificing liquidity.",
+      "features": [
+        "T-Bill backed, near-zero credit risk",
+        "Daily liquidity with same-day settlement",
+        "Competitive yield — currently 5.20% annualized",
+        "Minimum $500,000 investment",
+        "Automated cash sweep at end of day",
+        "IRS Form 1099-INT reporting included"
+      ],
+      "profit_rate": "5.20% annualized (T-Bill rate linked)",
+      "eligibility": "Corporations and institutional clients. $500K minimum.",
+      "currencies": ["USD"]
+    }
+  ],
+  "signatories": [
+    {"id":"SIG-001","entityId":"ENT-001","userId":"USR-002","name":"James Hartwell","email":"j.hartwell@vertexgroup.com","role":"primary","approval_limit":5000000.00,"currency":"USD","status":"active","added_at":"2025-09-15T00:00:00Z"},
+    {"id":"SIG-002","entityId":"ENT-001","userId":"USR-004","name":"David Chen","email":"d.chen@vertexgroup.com","role":"maker","approval_limit":250000.00,"currency":"USD","status":"active","added_at":"2025-09-20T00:00:00Z"},
+    {"id":"SIG-003","entityId":"ENT-002","userId":"USR-002","name":"James Hartwell","email":"j.hartwell@vertexgroup.com","role":"primary","approval_limit":2000000.00,"currency":"USD","status":"active","added_at":"2025-10-01T00:00:00Z"}
+  ],
+  "beneficiaries": [
+    {"id":"BEN-001","customerId":"CUST-1001","name":"Marcus Rodriguez","bankName":"Arttha Bank","accountNumber":"400150010001","iban":"US29ARTH0001400150010001","type":"intra-bank","nickname":"Marcus"},
+    {"id":"BEN-002","customerId":"CUST-1001","name":"Rachel Kim","bankName":"Bank of America","accountNumber":"4325901077821","iban":"US41BOFA0001004325901077821","type":"inter-bank","nickname":"Rachel — BofA"},
+    {"id":"BEN-003","customerId":"CUST-2001","name":"Precision Parts Inc.","bankName":"JPMorgan Chase","accountNumber":"7890123456001","iban":"US38JPMB0001007890123456001","type":"inter-bank","nickname":"Precision Parts"},
+    {"id":"BEN-004","customerId":"CUST-2001","name":"Titanium Alloy Corp","bankName":"Wells Fargo","accountNumber":"5501009988776","iban":"US62WFBK0001005501009988776","type":"inter-bank","nickname":"Titanium Alloy"}
+  ],
+  "notifications": [
+    {"id":"NOT-001","userId":"USR-002","type":"approval","title":"Payroll Batch Pending Approval","message":"David Chen submitted April 2026 payroll ($185,000) for your approval.","read":false,"createdAt":"2026-04-10T08:05:00Z","link":"#approvals"},
+    {"id":"NOT-002","userId":"USR-002","type":"approval","title":"Vendor Payment Pending","message":"Payment of $74,000 to Precision Parts Inc. requires your approval.","read":false,"createdAt":"2026-04-09T09:05:00Z","link":"#approvals"},
+    {"id":"NOT-003","userId":"USR-002","type":"transaction","title":"Payment Received","message":"$320,000 received from Global Dynamics Corp (INV-2026-0055).","read":true,"createdAt":"2026-04-09T14:05:00Z","link":"#accounts/ACC-3001"},
+    {"id":"NOT-004","userId":"USR-001","type":"transaction","title":"Direct Deposit Credited","message":"$5,500 payroll deposit from Salesforce Inc. credited to your savings account.","read":false,"createdAt":"2026-04-10T08:20:00Z","link":"#accounts/ACC-2001"},
+    {"id":"NOT-005","userId":"USR-001","type":"alert","title":"Savings Goal Milestone","message":"You've reached 80% of your Emergency Fund goal. Keep it up!","read":true,"createdAt":"2026-04-09T10:30:00Z","link":"#accounts/ACC-2001"},
+    {"id":"NOT-006","userId":"USR-003","type":"system","title":"KYC Review Required","message":"Customer Marcus Rodriguez (CUST-4001) KYC documents are pending review.","read":false,"createdAt":"2026-04-09T08:00:00Z","link":"#admin/kyc"},
+    {"id":"NOT-007","userId":"USR-003","type":"approval","title":"New Signatory Request","message":"James Hartwell requested to add Rachel Kim as signatory for Vertex Industries.","read":false,"createdAt":"2026-04-08T11:05:00Z","link":"#approvals"},
+    {"id":"NOT-008","userId":"USR-002","type":"system","title":"Scheduled Payment Reminder","message":"Upcoming equipment lease payment of $48,000 to Siemens Financial Services due in 3 days.","read":true,"createdAt":"2026-04-07T08:00:00Z","link":"#payments"}
+  ],
+  "auditLogs": [
+    {"id":"AUD-001","timestamp":"2026-04-10T08:05:00Z","userId":"USR-004","userName":"David Chen","action":"UPLOAD_BATCH","resource":"PB-001","details":"Uploaded payroll batch — April 2026 ($185,000, 4 records)","ipAddress":"10.0.1.45","status":"success"},
+    {"id":"AUD-002","timestamp":"2026-04-09T14:02:00Z","userId":"USR-002","userName":"James Hartwell","action":"LOGIN","resource":"SESSION","details":"Biometric login from registered device (DEV-JH-001)","ipAddress":"10.0.1.22","status":"success"},
+    {"id":"AUD-003","timestamp":"2026-04-09T09:00:00Z","userId":"USR-004","userName":"David Chen","action":"CREATE_PAYMENT","resource":"PMT-005","details":"Created vendor payment — Precision Parts Inc. ($74,000)","ipAddress":"10.0.1.45","status":"success"},
+    {"id":"AUD-004","timestamp":"2026-04-08T11:00:00Z","userId":"USR-002","userName":"James Hartwell","action":"REQUEST_SIGNATORY","resource":"SIG-REQ-001","details":"Requested addition of Rachel Kim as signatory (limit $100,000)","ipAddress":"10.0.1.22","status":"success"},
+    {"id":"AUD-005","timestamp":"2026-04-07T16:30:00Z","userId":"USR-003","userName":"Elena Vasquez","action":"KYC_REVIEW","resource":"CUST-2001","details":"Reviewed and approved KYC documents for Vertex Industries Group","ipAddress":"10.0.2.10","status":"success"},
+    {"id":"AUD-006","timestamp":"2026-04-06T10:05:00Z","userId":"USR-002","userName":"James Hartwell","action":"APPROVE_PAYMENT","resource":"PMT-007","details":"Approved EU supplier payment to Herrenknecht AG (€42,000)","ipAddress":"10.0.1.22","status":"success"},
+    {"id":"AUD-007","timestamp":"2026-04-05T16:30:00Z","userId":"USR-002","userName":"James Hartwell","action":"APPROVE_PAYMENT","resource":"PMT-006","details":"Approved business insurance renewal — Chubb Group ($22,500)","ipAddress":"10.0.1.22","status":"success"},
+    {"id":"AUD-008","timestamp":"2026-04-05T09:15:00Z","userId":"USR-001","userName":"Sarah Mitchell","action":"TRANSFER","resource":"TRF-20260405","details":"P2P transfer to Marcus Rodriguez ($1,200)","ipAddress":"192.168.1.100","status":"success"},
+    {"id":"AUD-009","timestamp":"2026-04-04T14:00:00Z","userId":"USR-003","userName":"Elena Vasquez","action":"ROLE_UPDATE","resource":"USR-004","details":"Updated David Chen permissions — enabled bulk upload and wire initiation","ipAddress":"10.0.2.10","status":"success"},
+    {"id":"AUD-010","timestamp":"2026-04-01T10:00:00Z","userId":"USR-003","userName":"Elena Vasquez","action":"ONBOARD_CUSTOMER","resource":"CUST-4001","details":"Initiated retail onboarding for Marcus Rodriguez","ipAddress":"10.0.2.10","status":"success"}
+  ],
+  "receivables": [
+    {"id":"REC-001","entityId":"ENT-001","customer":"Global Dynamics Corp","invoiceNumber":"INV-2026-0058","amount":185000.00,"currency":"USD","issueDate":"2026-03-15","dueDate":"2026-05-15","status":"outstanding","agingBucket":"current"},
+    {"id":"REC-002","entityId":"ENT-001","customer":"Meridian Energy Solutions","invoiceNumber":"INV-2026-0054","amount":92000.00,"currency":"USD","issueDate":"2026-02-20","dueDate":"2026-04-20","status":"outstanding","agingBucket":"30days"},
+    {"id":"REC-003","entityId":"ENT-001","customer":"CoreTech Systems Inc.","invoiceNumber":"INV-2025-0182","amount":47500.00,"currency":"USD","issueDate":"2025-12-10","dueDate":"2026-02-10","status":"overdue","agingBucket":"60days"},
+    {"id":"REC-004","entityId":"ENT-001","customer":"Pacific Shield Defense","invoiceNumber":"INV-2025-0155","amount":63000.00,"currency":"USD","issueDate":"2025-11-05","dueDate":"2026-01-05","status":"overdue","agingBucket":"90plus"},
+    {"id":"REC-005","entityId":"ENT-002","customer":"Airbus SE","invoiceNumber":"INV-2026-0031","amount":128000.00,"currency":"EUR","issueDate":"2026-03-01","dueDate":"2026-05-01","status":"outstanding","agingBucket":"current"},
+    {"id":"REC-006","entityId":"ENT-001","customer":"Lockheed Martin Corp","invoiceNumber":"INV-2026-0060","amount":215000.00,"currency":"USD","issueDate":"2026-04-01","dueDate":"2026-06-01","status":"outstanding","agingBucket":"current"}
+  ],
+  "scheduledPayments": [
+    {"id":"SCHED-001","entityId":"ENT-001","accountId":"ACC-3001","beneficiary":"Siemens Financial Services","amount":48000.00,"currency":"USD","frequency":"quarterly","nextDate":"2026-07-07","narration":"Equipment Lease Q3 2026","status":"active"},
+    {"id":"SCHED-002","entityId":"ENT-001","accountId":"ACC-3001","beneficiary":"AWS Cloud Services","amount":9800.00,"currency":"USD","frequency":"monthly","nextDate":"2026-05-04","narration":"Cloud infrastructure — May 2026","status":"active"},
+    {"id":"SCHED-003","customerId":"CUST-1001","accountId":"ACC-2001","beneficiary":"Skyline Properties LLC","amount":2400.00,"currency":"USD","frequency":"monthly","nextDate":"2026-05-08","narration":"Rent — May 2026","status":"active"},
+    {"id":"SCHED-004","customerId":"CUST-1001","accountId":"ACC-2001","beneficiary":"PG&E","amount":128.40,"currency":"USD","frequency":"monthly","nextDate":"2026-05-07","narration":"PG&E Utility — May 2026","status":"active"}
+  ],
+  "cashFlow": {
+    "ENT-001": {
+      "months": ["Oct 2025","Nov 2025","Dec 2025","Jan 2026","Feb 2026","Mar 2026"],
+      "inflows": [820000, 910000, 780000, 1050000, 1180000, 1140000],
+      "outflows": [640000, 750000, 820000, 780000, 910000, 694300]
+    }
+  }
+}
